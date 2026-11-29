@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM cgr.dev/chainguard/bash@sha256:950224f7d40caa12584f620743aaba2c0f964a0e669ec1f4443ce890e475bbff AS fetcher
+FROM --platform=$BUILDPLATFORM cgr.dev/chainguard/bash@sha256:5aded0369e9d64140bf3f265951fe52f5b73c6eff916e013b56efd7697b30fb8 AS fetcher
 
 ARG TARGETOS
 ARG TARGETARCH

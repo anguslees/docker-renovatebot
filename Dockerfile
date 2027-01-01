@@ -13,7 +13,7 @@ RUN curl -L -o /out/bazelisk https://github.com/bazelbuild/bazelisk/releases/dow
 RUN chmod a+x /out/*
 RUN ln -s bazelisk /out/bazel
 
-FROM ghcr.io/renovatebot/renovate@sha256:a075d180705c51b22fdb49b938c7b5fb2736b7464a6a59a8df3f7ca5c6fc9187
+FROM ghcr.io/renovatebot/renovate@sha256:0f16f4775c300d3edb661f6c93842921ff0a19bf1400bef28aad93bc4b7957aa
 
 COPY --from=fetcher /out/* /usr/local/bin/
 
